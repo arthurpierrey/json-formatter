@@ -1,0 +1,7 @@
+{
+  "name": "json-formatter-api",
+  "version": "1.0.0",
+  "description": "JSON Formatter, Validator & Minifier API — RapidAPI ready",
+  "private": true,
+  "engines": { "node": ">=18" }
+}
